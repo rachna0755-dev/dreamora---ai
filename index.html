@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ff">
+  <meta name="description" content="Dreamora AI brings creative tools, app ideas, learning and everyday AI assistance together.">
+  <title>Dreamora AI — One AI. Endless Possibilities.</title>
+  <style>
+    :root{--ink:#292344;--muted:#716b87;--purple:#7758d8;--pink:#f1b6d7;--lav:#eee8ff;--paper:#fcfbff;--line:#eeeaf6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#ffffffd9;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.6px}.mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#9c82f1,#f3b9dc);display:grid;place-items:center;color:white;font-size:21px;box-shadow:0 7px 18px #a88be64a}
+    .links{display:flex;gap:28px;color:var(--muted);font-size:14px}.links a:hover{color:var(--purple)}.nav-cta,.primary{background:var(--purple);color:white;padding:12px 19px;border-radius:13px;font-weight:700;font-size:14px;box-shadow:0 8px 20px #7758d82b}
+    .hero{padding:88px 0 74px;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#f8e3f3 0,transparent 34%),radial-gradient(ellipse at 8% 75%,#e9e2ff 0,transparent 34%)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #e7defb;border-radius:99px;background:#ffffffb8;color:#7259bd;font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}
+    h1{font-size:clamp(44px,6vw,72px);line-height:1.04;letter-spacing:-3.5px;margin:22px 0 18px;max-width:680px}h1 span{background:linear-gradient(90deg,#7657d5,#d27bb5);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:570px;margin:0 0 30px}.actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap}.secondary{padding:12px 19px;border:1px solid #ded7ee;background:#ffffffb8;border-radius:13px;font-weight:700;font-size:14px}
+    .note{font-size:12px;color:#89839a;margin-top:17px}.preview{position:relative;padding:18px;border:1px solid #ffffff;background:#ffffffc9;border-radius:26px;box-shadow:0 25px 70px #4d3a821c;transform:rotate(1.5deg)}
+    .preview-top{display:flex;justify-content:space-between;align-items:center;padding:4px 5px 16px;font-size:12px;color:#89839a}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;background:#d9d1e8;border-radius:50%}
+    .mock-title{font-weight:800;font-size:20px;margin:6px 4px 15px}.mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mock-card{padding:16px;border-radius:17px;min-height:112px;background:#f2edff}.mock-card:nth-child(2){background:#fff0f7}.mock-card:nth-child(3){background:#edf7ff}.mock-card:nth-child(4){background:#f2f7ed}.mock-icon{font-size:22px}.mock-card b{display:block;margin-top:11px;font-size:13px}.mock-card small{color:#817b91;font-size:11px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{font-size:12px;color:var(--purple);font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.6px;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+    .tools{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.tool{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;min-height:190px;box-shadow:0 8px 28px #33205d08}.tool .symbol{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:var(--lav);font-size:21px}.tool:nth-child(2) .symbol{background:#ffedf6}.tool:nth-child(3) .symbol{background:#eaf5ff}.tool:nth-child(4) .symbol{background:#eef7ed}.tool:nth-child(5) .symbol{background:#fff3e8}.tool:nth-child(6) .symbol{background:#f3edff}
+    .tool h3{font-size:17px;margin:17px 0 8px}.tool p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}.soon{display:inline-block;margin-top:14px;font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:#8b78c4;background:#f4f0ff;padding:5px 8px;border-radius:99px;font-weight:800}
+    .vision{background:linear-gradient(120deg,#f0ebff,#fff0f7);text-align:center}.vision h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.4px;margin:12px 0}.vision p{max-width:660px;margin:0 auto;color:var(--muted);line-height:1.8}
+    footer{padding:27px 0;border-top:1px solid var(--line);color:#89839a;font-size:12px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:38px}.preview{max-width:520px;margin:auto}.tools{grid-template-columns:repeat(2,1fr)}.links{display:none}.hero{padding:65px 0 55px}}
+    @media(max-width:520px){.tools{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1120px)}h1{letter-spacing:-2.3px}.lead{font-size:16px}.nav-cta{padding:10px 13px}}
+  </style>
+</head>
+<body>
+  <header><nav class="wrap">
+    <a class="brand" href="#"><span class="mark">✦</span> Dreamora AI</a>
+    <div class="links"><a href="#tools">Explore tools</a><a href="#vision">Our vision</a></div>
+    <a class="nav-cta" href="#tools">Explore Dreamora</a>
+  </nav></header>
+  <main>
+    <section class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">✧ Your ideas, made possible</div>
+        <h1>One AI.<br><span>Endless Possibilities.</span></h1>
+        <p class="lead">A creative space for big ideas and everyday tasks. Dreamora AI brings app building, design, learning and helpful AI tools together in one place.</p>
+        <div class="actions"><a class="primary" href="#tools">Discover the tools <span aria-hidden="true">→</span></a><a class="secondary" href="#vision">Meet Dreamora</a></div>
+        <p class="note">A growing creative platform. More tools are on the way.</p>
+      </div>
+      <div class="preview" aria-label="Illustration of the Dreamora AI tool dashboard">
+        <div class="preview-top"><span>YOUR CREATIVE SPACE</span><span class="dots"><i></i><i></i><i></i></span></div>
+        <div class="mock-title">What will you create today?</div>
+        <div class="mock-grid">
+          <div class="mock-card"><span class="mock-icon">✧</span><b>Build an app</b><small>Turn ideas into plans</small></div>
+          <div class="mock-card"><span class="mock-icon">◈</span><b>Design a logo</b><small>Explore your style</small></div>
+          <div class="mock-card"><span class="mock-icon">✎</span><b>Get assistance</b><small>Make tasks easier</small></div>
+          <div class="mock-card"><span class="mock-icon">⌘</span><b>Study smarter</b><small>Learn at your pace</small></div>
+        </div>
+      </div>
+    </div></section>
+    <section id="tools"><div class="wrap">
+      <div class="section-head"><div class="kicker">Explore Dreamora</div><h2>One home for all your ideas</h2><p>Dreamora is being imagined as a collection of simple, creative tools that help you go from “what if?” to “let's make it.”</p></div>
+      <div class="tools">
+        <article class="tool"><div class="symbol">✧</div><h3>AI App Builder</h3><p>Shape an app idea into a clear plan and bring your concept to life.</p><span class="soon">Coming soon</span></article>
+        <article class="tool"><div class="symbol">◈</div><h3>AI Logo Designer</h3><p>Explore visual directions and create a look for your next big idea.</p><span class="soon">Coming soon</span></article>
+        <article class="tool"><div class="symbol">✦</div><h3>AI Assistant</h3><p>Get help brainstorming, writing, organising and solving everyday tasks.</p><span class="soon">Coming soon</span></article>
+        <article class="tool"><div class="symbol">⌘</div><h3>Student Tools</h3><p>Make learning, revision and study planning feel more manageable.</p><span class="soon">Coming soon</span></article>
+        <article class="tool"><div class="symbol">✎</div><h3>Creative Studio</h3><p>Give your imagination a place to grow with creative project tools.</p><span class="soon">Coming soon</span></article>
+        <article class="tool"><div class="symbol">✧</div><h3>Everyday Productivity</h3><p>Bring plans, notes and useful workflows into one organised space.</p><span class="soon">Coming soon</span></article>
+      </div>
+    </div></section>
+    <section class="vision" id="vision"><div class="wrap"><div class="kicker">The Dreamora vision</div><h2>Big ideas deserve a place to begin.</h2><p>Our mission is to make creative technology feel simple, welcoming and useful for everyone. Dreamora AI is just getting started — imagine it, shape it, create it.</p></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 Dreamora AI</span><span>Imagine It. Create It.</span></div></footer>
+</body>
+</html>
